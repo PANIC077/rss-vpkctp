@@ -47,3 +47,8 @@
   },
   "private": true
 }
+"scripts": {
+  "dev": "expo start",
+  "build": "expo export --platform web",
+  "web": "expo start --web"
+}
