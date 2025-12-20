@@ -5,7 +5,10 @@
   "scripts": {
     "start": "bunx rork start -p 13nkz9a0s9zeg3qy45fug --tunnel",
     "start-web": "bunx rork start -p 13nkz9a0s9zeg3qy45fug --web --tunnel",
-    "start-web-dev": "DEBUG=expo* bunx rork start -p 13nkz9a0s9zeg3qy45fug --web --tunnel"
+    "start-web-dev": "DEBUG=expo* bunx rork start -p 13nkz9a0s9zeg3qy45fug --web --tunnel",
+    "dev": "expo start",
+    "build": "expo export --platform web",
+    "web": "expo start --web"
   },
   "dependencies": {
     "@expo/vector-icons": "^14.1.0",
@@ -46,9 +49,4 @@
     "typescript": "~5.8.3"
   },
   "private": true
-}
-"scripts": {
-  "dev": "expo start",
-  "build": "expo export --platform web",
-  "web": "expo start --web"
 }
